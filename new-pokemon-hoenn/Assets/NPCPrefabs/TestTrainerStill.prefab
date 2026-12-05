@@ -245,6 +245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 1342640348597609408}
   label: trigger music
   getClipsFromArea: 0
@@ -266,6 +267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 6206834959908735435}
   alertObject: {fileID: 3254360312741342902, guid: dce51a943d2a54f44a216be821939307, type: 3}
 --- !u!114 &6206834959908735435
@@ -281,6 +283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 7214090465150011467}
   moveToPlayer: 1
   xFirst: 0
@@ -300,7 +303,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 8076466987143524744}
+  stateSender: {fileID: 0}
   outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
   confirmationDelaySeconds: 0
   messages:
@@ -318,8 +323,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   timeToWait: 1
+  stateToPass: {fileID: 0}
   transitionObjPrefab: {fileID: 5943331842627113238, guid: 39bdca81c1f9cd845b7ae9a2e6dc12d5, type: 3}
   destroyOwnTransitionAfterWait: 0
   previousTransitionToDestroy: {fileID: 0}
@@ -336,6 +343,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 408516362562542856}
   isDoubleBattle: 0
   trainerTitle: Trainer
@@ -364,6 +372,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -380,6 +389,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -396,6 +406,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -412,6 +423,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -428,6 +440,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -444,6 +457,7 @@ MonoBehaviour:
     moves: []
     moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   battleInventory: []
   inventoryTemplate: []
 --- !u!114 &3543319353181869969
@@ -472,6 +486,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   label: battle music
   getClipsFromArea: 0
@@ -493,6 +508,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   label: victory music
   getClipsFromArea: 0
@@ -514,6 +530,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   toMarkComplete:
   - {fileID: 6796235339155225970}
@@ -531,7 +548,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
+  stateSender: {fileID: 0}
   outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
   confirmationDelaySeconds: 0
   messages:
@@ -590,18 +609,18 @@ MonoBehaviour:
   state: 0
   spriteRenderer: {fileID: 364817839153986707}
   sprites:
-  - {fileID: 21300000, guid: 48b45aa290f7fbd46a7be3b335821156, type: 3}
-  - {fileID: 21300000, guid: 25f3511900e58fa42846ee6f69e34f8e, type: 3}
-  - {fileID: 21300000, guid: 15c10ec4a1d1a02439867892af64423a, type: 3}
-  - {fileID: 21300000, guid: a7f6f0a9e6796944daf99875eec0dc2c, type: 3}
-  - {fileID: 21300000, guid: c0f60c52ef143724fb00596433304f9f, type: 3}
-  - {fileID: 21300000, guid: faf00ee09657ae846b50ebc56e987c81, type: 3}
-  - {fileID: 21300000, guid: 9ae6ab63da4c03d4793ddaebbc29df17, type: 3}
-  - {fileID: 21300000, guid: 249ae0da31bfa95419775da350232950, type: 3}
-  - {fileID: 21300000, guid: cc0cfbf6718be0540865ff697b461baa, type: 3}
-  - {fileID: 21300000, guid: ae3000248f2950c439f37062f16a120c, type: 3}
-  - {fileID: 21300000, guid: 2ad44190aa7956d46a4d87164c6db521, type: 3}
-  - {fileID: 21300000, guid: 267bbd8cd74ee9b4ab4082fd3fa95bd0, type: 3}
+  - {fileID: -781746410, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: 1102913969, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -1797258283, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -1819363177, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: 1252005695, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -475466124, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -789779903, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -89131834, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -1662274975, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: 1494018120, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: 668205097, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  - {fileID: -223497272, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
 --- !u!114 &-8647103234520248257
 MonoBehaviour:
   m_ObjectHideFlags: 0
