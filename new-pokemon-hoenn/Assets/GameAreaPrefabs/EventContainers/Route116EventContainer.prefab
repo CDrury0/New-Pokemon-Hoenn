@@ -505,18 +505,6 @@ PrefabInstance:
       propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: c2f7bf5af0bda3f4f98143729ee36fee, type: 2}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: a494ea5860387d441983aa180d1bb74e, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[1]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 826dc11843354af46a6f667dcb3cb72b, type: 3}
     - target: {fileID: 8671835066302808280, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_Name
       value: YoungsterJoey
@@ -619,22 +607,6 @@ PrefabInstance:
       propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: b715d5d996d959f468a87bf46ddcee67, type: 2}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 92fd833a8f54e6a4a90a5ce861da3412, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[1]
-      value: 
-      objectReference: {fileID: 1682630347, guid: b3db69adb2af27746931b682e3455cb1, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[2]
-      value: 
-      objectReference: {fileID: 1682630347, guid: fdf381f8f288be342b570fcdb0cd13e5, type: 3}
     - target: {fileID: 8671835066302808280, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_Name
       value: BugCatcherJose

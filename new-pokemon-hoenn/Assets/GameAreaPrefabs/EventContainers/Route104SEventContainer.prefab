@@ -271,14 +271,6 @@ PrefabInstance:
       propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: 147c739945d3cf54c88101391d88d2b7, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 9b01503c0a77adf449b5020cbca0d24f, type: 3}
     - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_Name
       value: FishermanDarian
@@ -373,22 +365,6 @@ PrefabInstance:
       propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: d6ec78c98fed7be49b7275ec9802124e, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 37a9e3d8b9a8b9e4f8bbb2070cc07707, type: 3}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[1]
-      value: 
-      objectReference: {fileID: 1682630347, guid: b3db69adb2af27746931b682e3455cb1, type: 3}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[2]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 0ce3ed085f23e1a40ab424f199f76853, type: 3}
     - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_Name
       value: LadyCindy
@@ -491,38 +467,6 @@ PrefabInstance:
       propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: 21a8d2e5339166d4ba9318e234020777, type: 2}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].moves.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 0ce3ed085f23e1a40ab424f199f76853, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[1]
-      value: 
-      objectReference: {fileID: 1682630347, guid: b3db69adb2af27746931b682e3455cb1, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].moves.Array.data[2]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 37a9e3d8b9a8b9e4f8bbb2070cc07707, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].moves.Array.data[0]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 7b371951088c6934a92f060e05eb82a8, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].moves.Array.data[1]
-      value: 
-      objectReference: {fileID: 1682630347, guid: bc2e956fccac2c44681ebe4722aa2919, type: 3}
-    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].moves.Array.data[2]
-      value: 
-      objectReference: {fileID: 1682630347, guid: 5d2cac0f75adb864da8466eb8554729a, type: 3}
     - target: {fileID: 8671835066302808280, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_Name
       value: YoungsterBilly
