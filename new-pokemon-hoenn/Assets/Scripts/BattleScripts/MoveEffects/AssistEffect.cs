@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class AssistEffect : CallMoveEffect, ICheckMoveFail
@@ -24,7 +25,7 @@ public class AssistEffect : CallMoveEffect, ICheckMoveFail
         List<GameObject> usableMoves = new();
         foreach(var ally in allies){
             if(ally != user.pokemon)
-                usableMoves.AddRange(ally.moves);
+                usableMoves.AddRange(ally.moves.Select(slot => slot.Move));
         }
         RemoveIllegalMoves(usableMoves);
         return usableMoves;

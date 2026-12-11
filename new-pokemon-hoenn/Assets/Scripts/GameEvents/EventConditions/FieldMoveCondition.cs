@@ -28,7 +28,7 @@ public class FieldMoveCondition : EventCondition, IStateDialogue, IStateFeature
             return false;
 
         foreach(Pokemon p in PlayerParty.Party.members){
-            if(p.moves.Contains(requiredMove)){
+            if(p.moves.Find(slot => slot.Move == requiredMove) != null){
                 members = new(p, members.Item2);
                 return true;
             }

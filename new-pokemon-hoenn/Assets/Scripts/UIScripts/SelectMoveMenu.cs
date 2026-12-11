@@ -8,7 +8,7 @@ public class SelectMoveMenu : MonoBehaviour
 
     public void UpdateMenu(Pokemon p, System.Action<int> action){
         for(int i = 0; i < buttons.Length; i++){
-            MoveData data = p.moves[i]?.GetComponent<MoveData>();
+            MoveData data = p.moves[i].Move.GetComponent<MoveData>();
             if(data == null){
                 buttons[i].gameObject.SetActive(false);
                 continue;
@@ -17,7 +17,7 @@ public class SelectMoveMenu : MonoBehaviour
             if(p.moves[i] == null || !check.CanBeUsed(p, i)){
                 buttons[i].button.interactable = false;
             }
-            buttons[i].SetMoveInfo(p.movePP[i], p.moveMaxPP[i], data, p);
+            buttons[i].SetMoveInfo(p.moves[i].CurrentPP, p.moves[i].MaxPP, data, p);
             int avoidStupidClosureRule = i;
             buttons[i].button.onClick.AddListener(() => {
                 action(avoidStupidClosureRule);

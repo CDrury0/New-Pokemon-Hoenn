@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class ApplyEncore : ApplyIndividualEffect, ICheckMoveSelectable, IApplyEffect
@@ -24,7 +25,7 @@ public class ApplyEncore : ApplyIndividualEffect, ICheckMoveSelectable, IApplyEf
 
     public List<GameObject> GetUnusableMoves(BattleTarget target)
     {
-        List<GameObject> unusableMoves = new List<GameObject>(target.pokemon.moves);
+        List<GameObject> unusableMoves = target.pokemon.moves.Select(slot => slot.Move).ToList();
         unusableMoves.Remove(MoveData.GetBaseMove(CombatSystem.MoveRecordList.FindRecordLastUsedBy(target.pokemon).moveUsed));
         return unusableMoves;
     }

@@ -10,7 +10,7 @@ public class ItemPPUp : ItemEffect, ICheckMoveItemUse
     [SerializeField] private int numBoosts;
 
     public bool CanBeUsed(Pokemon p, int move) {
-        return p.moveMaxPP[move] < p.moves[move].GetComponent<MoveData>().maxPP * MAGIC_PP_NUMERATOR / MAGIC_PP_DENOMINATOR;
+        return p.moves[move].CanRaiseMaxPP();
     }
 
     public override bool CanEffectBeUsed(Pokemon p) {
@@ -23,11 +23,8 @@ public class ItemPPUp : ItemEffect, ICheckMoveItemUse
     }
 
     protected override IEnumerator ItemEffectImplementation(Pokemon p, BattleHUD hudObj, Func<string, IEnumerator> messageOutput, int whichMove) {
-        MoveData moveData = p.moves[whichMove].GetComponent<MoveData>();
-        int amountAdded = (moveData.maxPP * numBoosts) / MAGIC_PP_DENOMINATOR;
-        p.moveMaxPP[whichMove] += amountAdded;
-        p.movePP[whichMove] += amountAdded;
-        message = "Max PP for " + p.nickName + "'s " + moveData.moveName + " was increased";
+        p.moves[whichMove].RaiseMaxPP(numBoosts);
+        message = "Max PP for " + p.nickName + "'s " + p.moves[whichMove].Move.GetComponent<MoveData>().moveName + " was increased";
         yield break;
     }
 }

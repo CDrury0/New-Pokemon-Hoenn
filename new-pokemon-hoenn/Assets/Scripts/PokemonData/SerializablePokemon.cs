@@ -19,9 +19,7 @@ public class SerializablePokemon
     public float weight;
     public ItemData heldItem;
     [Tooltip("Only the moves you want to specify are necessary")]
-    public List<GameObject> moves;
-    [Tooltip("Leaving 0 will make the PP whatever the max is for the move at the corresponding index")]
-    public int[] moveMaxPP = new int[4];
+    public List<MoveSlot> moves;
     [Tooltip("Null reference will result in a neutral nature when Pokemon is generated")]
     public PokemonNature nature;
     public PokemonType hiddenPowerType;

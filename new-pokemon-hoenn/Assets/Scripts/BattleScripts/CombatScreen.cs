@@ -141,8 +141,9 @@ public class CombatScreen : MonoBehaviour
             buttonImage.color = emptyColor;
         }
         else{
-            MoveData moveData = pokemon.moves[whichMove].GetComponent<MoveData>();
-            buttonText.text = moveData.moveName + " " + pokemon.movePP[whichMove] + "/" + pokemon.moveMaxPP[whichMove];
+            MoveSlot slot = pokemon.moves[whichMove];
+            MoveData moveData = slot.Move.GetComponent<MoveData>();
+            buttonText.text = moveData.moveName + " " + slot.CurrentPP + "/" + slot.MaxPP;
             buttonImage.color = moveData.GetEffectiveMoveType(pokemon).typeColor;
         }
         moveButtons[whichMove].interactable = isSelectable;

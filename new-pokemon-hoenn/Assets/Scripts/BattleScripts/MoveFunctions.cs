@@ -146,7 +146,7 @@ public class MoveFunctions : MonoBehaviour
         }
         unusableMoves.Add(null);
         unusableMoves.AddRange(GetImprisonMoves(user));
-        unusableMoves.AddRange(user.pokemon.moves.FindAll(move => user.pokemon.movePP[user.pokemon.moves.IndexOf(move)] == 0));
+        unusableMoves.AddRange(user.pokemon.moves.FindAll(slot => slot.CurrentPP == 0).Select(slot => slot.Move));
         return unusableMoves;
     }
 
@@ -154,7 +154,7 @@ public class MoveFunctions : MonoBehaviour
         List<BattleTarget> imprisonUsers = CombatSystem.BattleTargets.FindAll(b => b.teamBattleModifier.isPlayerTeam != user.teamBattleModifier.isPlayerTeam && b.individualBattleModifier.appliedEffects.Find(e => e.effect is ApplyImprison) != null);
         List<GameObject> imprisonedMoves = new List<GameObject>();
         foreach(BattleTarget b in imprisonUsers){
-            imprisonedMoves.AddRange(b.pokemon.moves);
+            imprisonedMoves.AddRange(b.pokemon.moves.Select(slot => slot.Move));
         }
         return imprisonedMoves;
     }
@@ -301,8 +301,9 @@ public class MoveFunctions : MonoBehaviour
 
     public void DeductPP(BattleTarget user){
         //account for pressure
-        if(user.pokemon.moves.Contains(user.turnAction)){
-            user.pokemon.movePP[user.pokemon.moves.IndexOf(user.turnAction)]--;
+        var usedSlot = user.pokemon.moves.Find(slot => slot.Move == user.turnAction);
+        if(usedSlot != null){
+            usedSlot.CurrentPP--;
         }
     }
 

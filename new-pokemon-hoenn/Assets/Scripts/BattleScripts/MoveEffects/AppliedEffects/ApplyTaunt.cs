@@ -14,12 +14,11 @@ public class ApplyTaunt : ApplyIndividualEffect, ICheckMoveSelectable, IApplyEff
         effectInfo.timer--;
     }
 
-    public List<GameObject> GetUnusableMoves(BattleTarget target)
-    {
-        List<GameObject> unusableMoves = new List<GameObject>();
-        foreach(GameObject move in target.pokemon.moves){
-            if(move.GetComponent<MoveData>().category == MoveData.Category.Status){
-                unusableMoves.Add(move);
+    public List<GameObject> GetUnusableMoves(BattleTarget target) {
+        List<GameObject> unusableMoves = new();
+        foreach(var slot in target.pokemon.moves){
+            if(slot.Move.GetComponent<MoveData>().category == MoveData.Category.Status){
+                unusableMoves.Add(slot.Move);
             }
         }
         return unusableMoves;

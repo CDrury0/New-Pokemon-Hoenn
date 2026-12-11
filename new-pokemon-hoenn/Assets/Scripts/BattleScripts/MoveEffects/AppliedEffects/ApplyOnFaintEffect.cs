@@ -17,8 +17,8 @@ public class ApplyOnFaintEffect : ApplyIndividualEffect, IApplyEffect
                 yield return StartCoroutine(CombatLib.Instance.WriteGlobalMessage(effectInfo.inflictor.GetName() + " took its attacker down with it!"));
             }
             else{
-                int whichMove = target.pokemon.moves.IndexOf(target.turnAction);
-                target.pokemon.movePP[whichMove] = 0;
+                MoveSlot slot = target.pokemon.moves.Find(slot => slot.Move == target.turnAction);
+                slot.CurrentPP = 0;
                 yield return StartCoroutine(CombatLib.Instance.WriteGlobalMessage(target.GetName() + "'s " + target.turnAction.GetComponent<MoveData>().moveName + " lost all its PP due to the grudge!"));
             }
         }

@@ -30,13 +30,9 @@ public class Trainer : EventAction
                 trainerPartyTemplate[i] = null;
                 continue;
             }
-            for (int j = 0; j < trainerPartyTemplate[i].moves.Count; j++){
-                if(trainerPartyTemplate[i].moveMaxPP[j] == 0){
-                    GameObject move = trainerPartyTemplate[i].moves[j];
-                    if (move != null){
-                        trainerPartyTemplate[i].moveMaxPP[j] = move.GetComponent<MoveData>().maxPP;
-                    }
-                }
+            for(int j = 0; j < trainerPartyTemplate[i].moves.Count; j++){
+                var slot = trainerPartyTemplate[i].moves[j];
+                trainerPartyTemplate[i].moves[j] = new(slot.Move, slot.MaxPP == 0 ? slot.Move.GetComponent<MoveData>().maxPP : slot.MaxPP);
             }
         }
     }

@@ -219,7 +219,7 @@ public class CombatSystem : MonoBehaviour
 
         bool[] isSelectables = new bool[ActiveTarget.pokemon.moves.Capacity];
         for(int i = 0; i < ActiveTarget.pokemon.moves.Count; i++){
-            GameObject move = ActiveTarget.pokemon.moves[i];
+            GameObject move = ActiveTarget.pokemon.moves[i].Move;
             isSelectables[i] = !unusableMoves.Contains(move);
         }
 
@@ -235,7 +235,7 @@ public class CombatSystem : MonoBehaviour
     }
 
     public void MoveButtonFunction(int whichMove){
-        ActiveTarget.turnAction = ActiveTarget.pokemon.moves[whichMove];
+        ActiveTarget.turnAction = ActiveTarget.pokemon.moves[whichMove].Move;
         combatScreen.HideMoveButtons();
         if(moveFunctions.MustChooseTarget(ActiveTarget.turnAction.GetComponent<MoveData>().targetType, ActiveTarget)){
             EnableTargetButtons();
