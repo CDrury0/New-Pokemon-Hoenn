@@ -155,18 +155,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 7501969365887359510}
     m_Modifications:
+    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: detectionRange
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: faceDirection.y
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: _eventTriggerID
       value: 7
       objectReference: {fileID: 0}
-    - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: movementToFacePlayer
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventActions.Array.data[0]
-      value: 
-      objectReference: {fileID: 7916078653249591753}
     - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_RootOrder
       value: 6
@@ -215,33 +215,47 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 8
       objectReference: {fileID: 0}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventActions.Array.data[0]
-      value: 
-      objectReference: {fileID: 7916078653249591753}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventsIfAlreadyDone.Array.data[0]
-      value: 
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerName
+      value: Gina & Mia
       objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerTitle
+      value: Twins
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: isDoubleBattle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].level
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].level
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: 21a8d2e5339166d4ba9318e234020777, type: 2}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: ef6b423a8e3e2a643a7d734d7cfd1900, type: 2}
     - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_Name
       value: TinwsGinaAndMiaExtra
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2598115513752736083, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 1342640348597609408, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 6206834959908735435, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 1422851680844052151, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 3543319353181869969, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 4819224395196761987, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 647040502150291600, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 408516362562542856, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 7467182502675333466, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 6312910199327790137, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
 --- !u!4 &4475241911598834701 stripped
 Transform:
@@ -505,17 +519,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
---- !u!114 &7916078653249591753 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2598115513752736083, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-  m_PrefabInstance: {fileID: 5320391439448230042}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b407f14476fd5343b67581841e27937, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &8829657375899260712 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}

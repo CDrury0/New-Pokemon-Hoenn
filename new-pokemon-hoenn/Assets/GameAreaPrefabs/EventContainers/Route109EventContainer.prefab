@@ -259,17 +259,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
---- !u!114 &7146408103346105122 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2598115513752736083, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-  m_PrefabInstance: {fileID: 5126072767392987761}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b407f14476fd5343b67581841e27937, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &8394592386742117827 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
@@ -392,10 +381,6 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 3
       objectReference: {fileID: 0}
-    - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventActions.Array.data[0]
-      value: 
-      objectReference: {fileID: 7146408103346105122}
     - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -444,42 +429,71 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 4
       objectReference: {fileID: 0}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventActions.Array.data[0]
-      value: 
-      objectReference: {fileID: 7146408103346105122}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: eventsIfAlreadyDone.Array.data[0]
-      value: 
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerName
+      value: Chandler & Lola
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerTitle
+      value: Tubers
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: isDoubleBattle
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
       value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].level
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[2].level
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[3].level
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].gender
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[2].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[3].gender
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: c695884295e4c0f46b9ca80f800fdb41, type: 2}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[2].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: c695884295e4c0f46b9ca80f800fdb41, type: 2}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[3].pokemonDefault
       value: 
       objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
     - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_Name
       value: TubersChandlerAndLolaExtra
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 408516362562542856, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 647040502150291600, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 4819224395196761987, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 3543319353181869969, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 1422851680844052151, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 6206834959908735435, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 1342640348597609408, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-    - {fileID: 2598115513752736083, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
 --- !u!4 &5297941328090317099 stripped
 Transform:
