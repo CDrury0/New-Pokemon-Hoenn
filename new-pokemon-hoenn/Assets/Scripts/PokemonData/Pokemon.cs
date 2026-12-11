@@ -7,6 +7,7 @@ public enum Gender {None, Male, Female}
 
 public class Pokemon : IStateDialogue, IStateFeature
 {
+    public const int MAX_MOVES = 4;
     public const int MAX_LEVEL = 100;
     public const int MAX_EV = 252;
     public const int MAX_EV_TOTAL = 512;
@@ -154,6 +155,11 @@ public class Pokemon : IStateDialogue, IStateFeature
         this.height = p.height != 0 ? p.height : this.pokemonDefault.height;
         this.heldItem = p.heldItem;
         this.moves = new List<GameObject>(p.moves);
+        if(moves.Count == 0) {
+            this.moves = new List<GameObject>(4){null, null, null, null};
+            WildPokemonLearnMoves(p.pokemonDefault, p.level);
+        }
+
         this.moveMaxPP = new int[4];
         this.movePP = new int[4];
         for(int i = 0; i < moves.Count; i++){            
@@ -314,7 +320,7 @@ public class Pokemon : IStateDialogue, IStateFeature
 
     private void WildPokemonLearnMoves(PokemonDefault pokemonDefault, int level){
         for(int i = level; i >= 0; i--){
-            if (!moves.Contains(null)){
+            if (!moves.Contains(null) && moves.Count == moves.Capacity){
                 break;
             }
             if (pokemonDefault.learnedMoves[i] != null){
