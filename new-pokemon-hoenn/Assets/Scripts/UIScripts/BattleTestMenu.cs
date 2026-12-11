@@ -71,12 +71,12 @@ public class BattleTestMenu : MonoBehaviour
         for(int i = 0; i < newParty.members.Capacity; i++){
             var newMon = new Pokemon(ReferenceLib.Instance.pokemonDefaultLib[Random.Range(0, ReferenceLib.Instance.pokemonDefaultLib.Count)], levelValue, false);
             newParty.members.Add(newMon);
-            newMon.moves = new List<GameObject>(4);
+            newMon.moves = new(Pokemon.MAX_MOVES);
             List<GameObject> movePool = new(allMoves);
             for(int j = 0; j < newMon.moves.Capacity; j++){
                 GameObject randomMove = movePool[Random.Range(0,movePool.Count)];
                 movePool.Remove(randomMove);
-                newMon.moves.Add(randomMove);
+                newMon.moves.Add(new(randomMove));
                 newMon.FillPP(j);
             }
         }
@@ -137,8 +137,7 @@ public class BattleTestMenu : MonoBehaviour
             return;
 
         for(int i = 0; i < selectedMoves.Count; i++){
-            activeMon.moves[i] = selectedMoves[i];
-            activeMon.FillPP(i);
+            activeMon.moves[i] = new(selectedMoves[i]);
         }
     }
 

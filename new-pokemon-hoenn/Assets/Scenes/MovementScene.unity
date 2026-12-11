@@ -5736,7 +5736,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1748e47f7ef5bd84e8b3c9cc4dde10aa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startWithParty: 1
+  startWithParty: 0
   startingParty:
   - pokemonDefault: {fileID: 11400000, guid: d6ec78c98fed7be49b7275ec9802124e, type: 2}
     ability: 51
@@ -5752,11 +5752,18 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves:
-    - {fileID: 1682630347, guid: cf7c7ed935ba7a54da1cd337273b739f, type: 3}
-    - {fileID: 1682630347, guid: 1847b6b8796c64240a11342072074501, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    moveMaxPP: 00000000000000000000000000000000
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
     nature: {fileID: 0}
     hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 11400000, guid: 067f31caec5ee5b4e8971912bccb749e, type: 2}
@@ -5773,11 +5780,18 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves:
-    - {fileID: 1682630347, guid: cf7c7ed935ba7a54da1cd337273b739f, type: 3}
-    - {fileID: 1682630347, guid: 1847b6b8796c64240a11342072074501, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    moveMaxPP: 00000000000000000000000000000000
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
     nature: {fileID: 0}
     hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 11400000, guid: 0f21f9dae7c185a4fbd1c2cb4a76bb09, type: 2}
@@ -5794,11 +5808,18 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves:
-    - {fileID: 1682630347, guid: cf7c7ed935ba7a54da1cd337273b739f, type: 3}
-    - {fileID: 1682630347, guid: 1847b6b8796c64240a11342072074501, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    moveMaxPP: 00000000000000000000000000000000
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
     nature: {fileID: 0}
     hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 11400000, guid: c76810937a6240d4e90df734baf3bf49, type: 2}
@@ -5815,11 +5836,18 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves:
-    - {fileID: 1682630347, guid: cf7c7ed935ba7a54da1cd337273b739f, type: 3}
-    - {fileID: 1682630347, guid: 1847b6b8796c64240a11342072074501, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    moveMaxPP: 00000000000000000000000000000000
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
+    - _move: {fileID: 0}
+      _currentPP: 0
+      _maxPP: 0
     nature: {fileID: 0}
     hiddenPowerType: {fileID: 0}
 --- !u!114 &1934170134

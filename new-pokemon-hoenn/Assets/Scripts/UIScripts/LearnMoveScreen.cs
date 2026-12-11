@@ -31,17 +31,14 @@ public class LearnMoveScreen : MonoBehaviour
         Proceed = true;
     }
 
-    ///<summary>Setting the argument to 4 (or any value larger than the largest index of pokemon.moves[]) indicates the move was not learned</summary>
+    ///<summary>Setting the argument to a value larger than (Pokemon.MAX_MOVES - 1) indicates the move was not learned</summary>
     public void SetLearnedMove(int moveReplaced) {
         this.MoveReplaced = moveReplaced;
         SetProceed();
     }
 
     private void LearnMove(Pokemon p, GameObject move) {
-        MoveData moveData = move.GetComponent<MoveData>();
-        p.moves[MoveReplaced] = move;
-        p.movePP[MoveReplaced] = moveData.maxPP;
-        p.moveMaxPP[MoveReplaced] = moveData.maxPP;
+        p.moves[MoveReplaced] = new(move);
     }
 
     public IEnumerator DoLearnMoveScreen(Pokemon p, GameObject move, System.Func<string, IEnumerator> messageOutput) {
@@ -57,7 +54,7 @@ public class LearnMoveScreen : MonoBehaviour
             moveDetailsText.text = moveData.moveDescription;
 
             for (int i = 0; i < movesKnownDisplays.Length; i++){
-                movesKnownDisplays[i].SetMoveInfo(p.movePP[i], p.moveMaxPP[i], p.moves[i].GetComponent<MoveData>(), p);
+                movesKnownDisplays[i].SetMoveInfo(p.moves[i].CurrentPP, p.moves[i].MaxPP, p.moves[i].Move.GetComponent<MoveData>(), p);
             }
 
             mainMenuGO.SetActive(true);
@@ -84,6 +81,6 @@ public class LearnMoveScreen : MonoBehaviour
     /// </summary>
     public static GameObject GetValidMoveToLearn(Pokemon p){
         GameObject tentativeMove = p.pokemonDefault.learnedMoves[p.level];
-        return tentativeMove != null && !p.moves.Contains(tentativeMove) ? tentativeMove : null;
+        return tentativeMove != null && p.moves.Find(slot => slot.Move == tentativeMove) != null ? tentativeMove : null;
     }
 }

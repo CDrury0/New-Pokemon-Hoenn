@@ -45,8 +45,8 @@ public class MoveData : MonoBehaviour, ICheckMoveFail, ICheckMoveSelectable, ISt
     }
 
     public List<GameObject> GetUnusableMoves(BattleTarget target){
-        List<GameObject> unusableMoves = new List<GameObject>();
-        if(target.pokemon.movePP[target.pokemon.moves.IndexOf(gameObject)] == 0){
+        List<GameObject> unusableMoves = new();
+        if(target.pokemon.moves.Find(slot => slot.Move == gameObject).CurrentPP == 0){
             unusableMoves.Add(gameObject);
         }
         return unusableMoves;

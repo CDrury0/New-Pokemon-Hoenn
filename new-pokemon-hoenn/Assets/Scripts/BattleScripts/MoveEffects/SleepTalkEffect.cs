@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class SleepTalkEffect : CallMoveEffect, ICheckMoveFail
@@ -24,9 +25,9 @@ public class SleepTalkEffect : CallMoveEffect, ICheckMoveFail
     }
 
     private List<GameObject> GetUsableMoves(BattleTarget user){
-        List<GameObject> usableMoves = new List<GameObject>(user.pokemon.moves);
+        List<GameObject> usableMoves = new(user.pokemon.moves.Select(slot => slot.Move));
         RemoveIllegalMoves(usableMoves);
-        usableMoves.RemoveAll(move => user.pokemon.movePP[usableMoves.IndexOf(move)] == 0); //sleep talk considers PP
+        usableMoves.RemoveAll(move => user.pokemon.moves.Find(slot => slot.Move).CurrentPP == 0); //sleep talk considers PP
         return usableMoves;
     }
 }

@@ -14,21 +14,10 @@ public class ChangePPEffect : MoveEffect, ICheckMoveFail
         return null;
     }
 
-    public override IEnumerator DoEffect(BattleTarget user, BattleTarget target, MoveData moveData)
-    {
-        int whichMove = target.pokemon.moves.IndexOf(MoveData.GetBaseMove(CombatSystem.MoveRecordList.FindRecordLastUsedBy(target.pokemon).moveUsed));
-        target.pokemon.movePP[whichMove] += ppChange;
-        CorrectPPOverflow(target, whichMove);
+    public override IEnumerator DoEffect(BattleTarget user, BattleTarget target, MoveData moveData) {
+        MoveSlot slot = target.pokemon.moves.Find(slot => slot.Move == MoveData.GetBaseMove(CombatSystem.MoveRecordList.FindRecordLastUsedBy(target.pokemon).moveUsed));
+        slot.CurrentPP += ppChange;
         string ppMessage = ppChange > 0 ? " gained PP!" : " lost PP!";
         yield return StartCoroutine(CombatLib.Instance.WriteGlobalMessage(target.GetName() + ppMessage));
-    }
-
-    private void CorrectPPOverflow(BattleTarget target, int whichMove){
-        if(target.pokemon.movePP[whichMove] < 0){
-            target.pokemon.movePP[whichMove] = 0;
-        }
-        else if(target.pokemon.movePP[whichMove] > target.pokemon.moveMaxPP[whichMove]){
-            target.pokemon.movePP[whichMove] = target.pokemon.moveMaxPP[whichMove];
-        }
     }
 }

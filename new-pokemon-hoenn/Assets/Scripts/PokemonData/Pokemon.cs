@@ -14,9 +14,7 @@ public class Pokemon : IStateDialogue, IStateFeature
     public const int MAX_IV = 31;
     public const int MAX_FRIENDSHIP = 255;
     public PokemonDefault pokemonDefault;
-    public List<GameObject> moves;
-    public int[] movePP = new int[4];
-    public int[] moveMaxPP = new int[4];
+    public List<MoveSlot> moves;
     public int[] effortValues = new int[6];
     public int[] individualValues = new int[6];
     public PokemonType hiddenPowerType;
@@ -125,14 +123,15 @@ public class Pokemon : IStateDialogue, IStateFeature
         type1 = pokemonDefault.type1;
         type2 = pokemonDefault.type2;
         numberID = p.numberID;
-        moves = new List<GameObject>{null, null, null, null};
-        int len = Mathf.Min(moves.Count, p.moveIDs.Count);
-        for(int i = 0; i < len; i++){
-            if(p.moveIDs[i] != -1){
-                moves[i] = ReferenceLib.Instance.moveManifest[p.moveIDs[i]];
-                movePP[i] = p.movePP[i];
-                moveMaxPP[i] = p.moveMaxPP[i];
-            }
+        moves = new(MAX_MOVES);
+        for(int i = 0; i < p.moveIDs.Count; i++){
+            var moveGO = ReferenceLib.Instance.moveManifest[p.moveIDs[i]];
+            if(moveGO == null)
+                continue;
+
+            var slot = new MoveSlot(moveGO, p.moveMaxPP[i]);
+            slot.CurrentPP = p.movePP[i];
+            moves.Add(slot);
         }
     }
 
@@ -154,24 +153,16 @@ public class Pokemon : IStateDialogue, IStateFeature
         this.gender = p.gender;
         this.height = p.height != 0 ? p.height : this.pokemonDefault.height;
         this.heldItem = p.heldItem;
-        this.moves = new List<GameObject>(p.moves);
+        this.moves = new(MAX_MOVES);
+        moves.AddRange(p.moves.FindAll(slot => slot.Move != null));
         if(moves.Count == 0) {
-            this.moves = new List<GameObject>(4){null, null, null, null};
             WildPokemonLearnMoves(p.pokemonDefault, p.level);
         }
 
-        this.moveMaxPP = new int[4];
-        this.movePP = new int[4];
         for(int i = 0; i < moves.Count; i++){            
-            if(p.moveMaxPP[i] != 0){
-                moveMaxPP[i] = p.moveMaxPP[i];
-            } else if(p.moves[i] != null) {
-                var moveData = p.moves[i].GetComponent<MoveData>();
-                moveMaxPP[i] = moveData?.maxPP ?? 0;
-            } else {
-                moveMaxPP[i] = 0;
+            if(moves[i].MaxPP == 0) {
+                moves[i].AutoFillPP();
             }
-            movePP[i] = moveMaxPP[i];
         }
 
         this.nickName = p.pokemonDefault.pokemonName;
@@ -190,8 +181,8 @@ public class Pokemon : IStateDialogue, IStateFeature
         CurrentHealth = stats[0];
         primaryStatus = PrimaryStatus.None;
         toxic = false;
-        for(int i = 0; i < moves.Count; i++)
-            movePP[i] = moveMaxPP[i];
+        foreach(var slot in moves)
+            slot.CurrentPP = slot.MaxPP;
     }
 
     public void Evolve(PokemonDefault evolveInto){
@@ -243,9 +234,7 @@ public class Pokemon : IStateDialogue, IStateFeature
     }
 
     public void FillPP(int whichMove){
-        MoveData move = this.moves[whichMove].GetComponent<MoveData>();
-        moveMaxPP[whichMove] = move.maxPP;
-        movePP[whichMove] = move.maxPP;
+        moves[whichMove].AutoFillPP();
     }
 
     private void FillSprites(Pokemon p){
@@ -305,7 +294,7 @@ public class Pokemon : IStateDialogue, IStateFeature
         type1 = pokemonDefault.type1;
         type2 = pokemonDefault.type2;
         numberID = Random.Range(1, 99999999);
-        moves = new List<GameObject>{null, null, null, null}; //must put 4 nulls in to reserve the space so Capacity will report the correct value
+        moves = new(MAX_MOVES);
     }
 
     //used upon evolution
@@ -320,15 +309,11 @@ public class Pokemon : IStateDialogue, IStateFeature
 
     private void WildPokemonLearnMoves(PokemonDefault pokemonDefault, int level){
         for(int i = level; i >= 0; i--){
-            if (!moves.Contains(null) && moves.Count == moves.Capacity){
-                break;
-            }
-            if (pokemonDefault.learnedMoves[i] != null){
-                int replaced = moves.IndexOf(null);
-                moves[replaced] = pokemonDefault.learnedMoves[i];
-                moveMaxPP[replaced] = pokemonDefault.learnedMoves[i].GetComponent<MoveData>().maxPP;
-                movePP[replaced] = pokemonDefault.learnedMoves[i].GetComponent<MoveData>().maxPP;
-            }
+            if(moves.Count == moves.Capacity)
+                return;
+
+            if(pokemonDefault.learnedMoves[i] != null)
+                moves.Add(new(pokemonDefault.learnedMoves[i]));
         }
     }
 

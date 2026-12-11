@@ -29,8 +29,8 @@ public class SummaryScreen : MonoBehaviour
         }
 
         for (int i = 0; i < movePlates.Length; i++){
-            if(p.moves[i] != null){
-                movePlates[i].SetMoveInfo(p.movePP[i], p.moveMaxPP[i], p.moves[i].GetComponent<MoveData>(), p);
+            if(i < p.moves.Count && p.moves[i] != null){
+                movePlates[i].SetMoveInfo(p.moves[i].CurrentPP, p.moves[i].MaxPP, p.moves[i].Move.GetComponent<MoveData>(), p);
                 movePlates[i].gameObject.SetActive(true);
             }
             else{

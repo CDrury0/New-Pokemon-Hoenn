@@ -51,9 +51,9 @@ public class SaveablePokemon
             primaryStatus = p.primaryStatus,
             hiddenPowerType = ReferenceLib.Instance.typeList.IndexOf(p.hiddenPowerType),
             experience = p.experience,
-            moveIDs = new List<GameObject>(p.moves).Select(m => m == null ? -1 : ReferenceLib.Instance.moveManifest.IndexOf(m)).ToList(),
-            movePP = new List<int>(p.movePP),
-            moveMaxPP = new List<int>(p.moveMaxPP),
+            moveIDs = new List<MoveSlot>(p.moves).Select(m => ReferenceLib.Instance.moveManifest.IndexOf(m.Move)).ToList(),
+            movePP = new List<MoveSlot>(p.moves).Select(m => m.CurrentPP).ToList(),
+            moveMaxPP = new List<MoveSlot>(p.moves).Select(m => m.MaxPP).ToList(),
             natureName = p.nature.name,
             metArea = p.metArea,
             metLevel = p.metLevel

@@ -14,14 +14,14 @@ public class ItemLearnMove : ItemEffect
         if(!canLearnMove.Contains(p.pokemonDefault))
             return false;
 
-        if(p.moves.Contains(moveToLearn))
+        if(p.moves.Find(slot => slot.Move == moveToLearn) != null)
             return false;
 
         foreach(var move in p.moves){
             if(move is null)
                 return true;
 
-            var fieldMove = move.GetComponent<FieldMove>();
+            var fieldMove = move.Move.GetComponent<FieldMove>();
             if(fieldMove is null || !fieldMove.CannotBeForgotten)
                 return true;
         }

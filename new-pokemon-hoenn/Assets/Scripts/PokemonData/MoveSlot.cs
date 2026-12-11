@@ -11,27 +11,23 @@ public class MoveSlot {
     [SerializeField] int _currentPP;
     public int CurrentPP {
         get => _currentPP;
-        set => Math.Clamp(value, 0, _maxPP);
+        set => _currentPP = Math.Clamp(value, 0, _maxPP);
     }
     [SerializeField] int _maxPP;
     public int MaxPP { get => _maxPP; }
 
     public MoveSlot(GameObject move) {
         _move = move;
-        _maxPP = move.GetComponent<MoveData>()?.maxPP ?? 0;
-        if(_maxPP == 0)
-            Debug.LogWarning("Failed to get valid maxPP value for move: " + move.name);
-
-        _currentPP = _maxPP;
+        AutoFillPP();
     }
 
     /// <summary>
-    /// For use when loading move slots from save file
+    /// For use when loading move slots from static sources
     /// </summary>
-    public MoveSlot(GameObject move, int currentPP, int maxPP) {
+    public MoveSlot(GameObject move, int maxPP) {
         _move = move;
         _maxPP = maxPP;
-        _currentPP = currentPP;
+        _currentPP = maxPP;
     }
 
     public bool CanRaiseMaxPP() {
@@ -46,5 +42,10 @@ public class MoveSlot {
 
     public void RestorePP() {
         CurrentPP = MaxPP;
+    }
+
+    public void AutoFillPP() {
+        _maxPP = _move.GetComponent<MoveData>().maxPP;
+        _currentPP = _maxPP;
     }
 }
