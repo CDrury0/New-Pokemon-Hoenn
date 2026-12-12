@@ -132,7 +132,7 @@ MonoBehaviour:
   triggerMethod: 0
   destroyIfAlreadyDone: 0
   destroyIfTrue: {fileID: 0}
-  _eventTriggerID: 1
+  _eventTriggerID: 0
   eventActions:
   - {fileID: 8515387424248639781}
   eventsIfAlreadyDone: []
@@ -151,6 +151,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 3596079666659334030}
   setLastHealPosition: 1
 --- !u!114 &3596079666659334030
@@ -166,6 +167,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 8960521073511408651}
   label: 
   getClipsFromArea: 0
@@ -187,7 +189,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
+  stateSender: {fileID: 0}
   outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
   confirmationDelaySeconds: 1
   messages:
