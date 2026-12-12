@@ -30,13 +30,17 @@ public class MoveSlot {
         _currentPP = maxPP;
     }
 
+    public int GetMaxBoostedPP() {
+        return _move.GetComponent<MoveData>().maxPP * MAGIC_PP_NUMERATOR / MAGIC_PP_DENOMINATOR;
+    }
+
     public bool CanRaiseMaxPP() {
-        return _maxPP < _move.GetComponent<MoveData>().maxPP * MAGIC_PP_NUMERATOR / MAGIC_PP_DENOMINATOR;
+        return _maxPP < GetMaxBoostedPP();
     }
 
     public void RaiseMaxPP(int intervals) {
         int amountAdded = _move.GetComponent<MoveData>().maxPP * intervals / MAGIC_PP_DENOMINATOR;
-        _maxPP += amountAdded;
+        _maxPP = Math.Min(_maxPP + amountAdded, GetMaxBoostedPP());
         CurrentPP += amountAdded;
     }
 
