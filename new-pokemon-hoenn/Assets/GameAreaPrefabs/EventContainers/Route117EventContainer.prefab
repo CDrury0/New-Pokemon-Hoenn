@@ -29,7 +29,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1003920430979442220}
-  - {fileID: 3102382150152696518}
+  - {fileID: 5870971484967090635}
   - {fileID: 7309389056847759916}
   - {fileID: 4689274504090022885}
   - {fileID: 1347428171998970695}
@@ -41,120 +41,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1752196477430033780
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 7501969365887359510}
-    m_Modifications:
-    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: detectionRange
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: faceDirection.y
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: _eventTriggerID
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_RootOrder
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 51.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 142
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: _eventTriggerID
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerName
-      value: Anna & Meg
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerTitle
-      value: Sr. & Jr.
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: isDoubleBattle
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].level
-      value: 16
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].level
-      value: 18
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].gender
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].gender
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: d6ec78c98fed7be49b7275ec9802124e, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: 098dd4acfdffd9d449499ab3c346e40b, type: 2}
-    - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_Name
-      value: SrAndJrAnnaAndMegExtra
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
---- !u!4 &3102382150152696518 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-  m_PrefabInstance: {fileID: 1752196477430033780}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2445432065541217525
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -173,6 +59,26 @@ PrefabInstance:
     - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: faceDirection.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: All I did was follow my heart, and now
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "they call me a BUG MANIAC\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "Still, I am an expert on BUG POK\xE9MON,"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[3]
+      value: so it's only natural.
       objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: _eventTriggerID
@@ -226,6 +132,22 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: Once a BUG CATCHER!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: And now a BUG MANIAC!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "But my love for POK\xE9MON remains unchanged!"
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerName
       value: Derek
@@ -237,6 +159,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: isDoubleBattle
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: "My ineptitude also remains unchanged\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -350,6 +280,26 @@ PrefabInstance:
       propertyPath: faceDirection.y
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "ANNA: Your POK\xE9MON have some good combinations."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: I'd say you're second only to us!
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "MEG: I dragged ANNA down\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[3]
+      value: If I didn't, she would have won!
+      objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -394,6 +344,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: 'ANNA: I''m with my pretty junior student'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: partner. I have to do good!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: 'MEG: I''m going to tag up with my super'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[3]
+      value: senior student partner and beat you!
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerName
       value: Anna & Meg
@@ -405,6 +375,26 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: isDoubleBattle
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: 'ANNA: I''m with my pretty junior student'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[1]
+      value: partner! Let me win!
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[2]
+      value: 'MEG: Oh, no!'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[3]
+      value: "I'm sorry, ANNA! I let you down\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -522,6 +512,18 @@ PrefabInstance:
       propertyPath: detectionRange
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "Try raising POK\xE9MON with more"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: attention to their character traits.
+      objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: _eventTriggerID
       value: 3
@@ -574,6 +576,18 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: Please, allow me to evaluate if you
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "have raised your POK\xE9MON properly."
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerName
       value: Lydia
@@ -581,6 +595,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerTitle
       value: Breeder
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: Yes, they are growing properly.
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -735,6 +757,172 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4942490356351556942, guid: 200f4c1c29002bb4c8ec4adcc9e23955, type: 3}
   m_PrefabInstance: {fileID: 6215180133835867163}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7072072245775722105
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 7501969365887359510}
+    m_Modifications:
+    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: detectionRange
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: faceDirection.y
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "ANNA: Your POK\xE9MON have some good combinations."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: I'd say you're second only to us!
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "MEG: I dragged ANNA down\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[3]
+      value: If I didn't, she would have won!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 51.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 142
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: 'ANNA: I''m with my pretty junior student'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: partner. I have to do good!
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: 'MEG: I''m going to tag up with my super'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[3]
+      value: senior student partner and beat you!
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerName
+      value: Anna & Meg
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerTitle
+      value: Sr. & Jr.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: isDoubleBattle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: 'ANNA: I''m with my pretty junior student'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[1]
+      value: partner! Let me win!
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[2]
+      value: 'MEG: Oh, no!'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[3]
+      value: "I'm sorry, ANNA! I let you down\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].level
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].level
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].gender
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: d6ec78c98fed7be49b7275ec9802124e, type: 2}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
+      value: 
+      objectReference: {fileID: 11400000, guid: 098dd4acfdffd9d449499ab3c346e40b, type: 2}
+    - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: m_Name
+      value: SrAndJrAnnaAndMeg (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+--- !u!4 &5870971484967090635 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+  m_PrefabInstance: {fileID: 7072072245775722105}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8236884811178945623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -745,6 +933,22 @@ PrefabInstance:
     - target: {fileID: -3792440079889342074, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: detectionRange
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "POK\xE9MON isn't all about power."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: Polishing a unique aspect of one's
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "character is another way of enjoying POK\xE9MON."
       objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: _eventTriggerID
@@ -798,6 +1002,18 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: Listen, could I get you to battle
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "the POK\xE9MON I'm raising?"
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerName
       value: Isaac
@@ -805,6 +1021,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerTitle
       value: Breeder
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: "You've raised yours superbly\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -908,6 +1132,18 @@ PrefabInstance:
       propertyPath: faceDirection.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "PSYCHIC POK\xE9MON are complex."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: You should try catching some.
+      objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: _eventTriggerID
       value: 9
@@ -960,6 +1196,18 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: Let me demonstrate the power
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "hidden within a PSYCHIC POK\xE9MON!"
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerName
       value: Brandi
@@ -971,6 +1219,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: isDoubleBattle
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: Astonishing!
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level

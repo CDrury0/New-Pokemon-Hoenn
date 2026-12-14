@@ -30,7 +30,6 @@ Transform:
   m_Children:
   - {fileID: 9122304186684839765}
   - {fileID: 8394592386742117827}
-  - {fileID: 5297941328090317099}
   - {fileID: 5573529606158580228}
   - {fileID: 8554037417154622930}
   - {fileID: 3941404139562237206}
@@ -48,13 +47,29 @@ PrefabInstance:
       propertyPath: detectionRange
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: I'm usually stronger than this!
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: I'm just seasick as a dog!
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[2]
+      value: "Yeah, I'm a SAILOR, but\u2026"
+      objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: _eventTriggerID
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_RootOrder
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_LocalPosition.x
@@ -100,6 +115,18 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "Urrrrppp\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: Battle? With me?
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerName
       value: Edmond
@@ -107,6 +134,18 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerTitle
       value: Sailor
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: "Urp\u2026 Ooooooohhhhhh\u2026"
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.data[1]
+      value: "Urrrrpppp\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -141,6 +180,10 @@ PrefabInstance:
     - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: faceDirection.y
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "After I showed you my round inner tube, too\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: _eventTriggerID
@@ -194,17 +237,33 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: Tadaah! See?
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: My inner tube's round!
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerName
-      value: Chandler & Lola
+      value: Chandler
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerTitle
-      value: Tubers
+      value: Tuber
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: isDoubleBattle
+      propertyPath: defeatDialogue.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: Too bad!
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -215,28 +274,12 @@ PrefabInstance:
       value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].gender
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[1].gender
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].gender
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].gender
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
@@ -245,18 +288,10 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
       value: 
-      objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].pokemonDefault
-      value: 
       objectReference: {fileID: 11400000, guid: c695884295e4c0f46b9ca80f800fdb41, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
     - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_Name
-      value: TubersChandlerAndLola
+      value: TuberChandler
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
@@ -279,6 +314,10 @@ PrefabInstance:
     - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: faceDirection.y
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "In the best port was the best TRAINER\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: m_RootOrder
@@ -324,6 +363,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: I've laid anchor in ports around the world,
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: but SLATEPORT's the best.
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerName
       value: Huey
@@ -331,6 +382,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerTitle
       value: Sailor
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: You're the best!
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
@@ -380,7 +439,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4942490356351556942, guid: b185fe847a8f4d99584b7b7b33e85517, type: 3}
       propertyPath: m_RootOrder
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4942490356351556942, guid: b185fe847a8f4d99584b7b7b33e85517, type: 3}
       propertyPath: m_LocalPosition.x
@@ -437,140 +496,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4942490356351556942, guid: b185fe847a8f4d99584b7b7b33e85517, type: 3}
   m_PrefabInstance: {fileID: 8225242959008538712}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &8852666023017062041
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 7501969365887359510}
-    m_Modifications:
-    - target: {fileID: -6946566576354051915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: faceDirection.y
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3320399566483130915, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: _eventTriggerID
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_RootOrder
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 94.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -50
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6796235339155225970, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: _eventTriggerID
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerName
-      value: Chandler & Lola
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerTitle
-      value: Tubers
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: isDoubleBattle
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].level
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].gender
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].gender
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].gender
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].gender
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[0].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: c695884295e4c0f46b9ca80f800fdb41, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[1].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[2].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: c695884295e4c0f46b9ca80f800fdb41, type: 2}
-    - target: {fileID: 8076466987143524744, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: trainerPartyTemplate.Array.data[3].pokemonDefault
-      value: 
-      objectReference: {fileID: 11400000, guid: 1f4ebae683141e340b39f60ac3109124, type: 2}
-    - target: {fileID: 8671835066302808280, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-      propertyPath: m_Name
-      value: TubersChandlerAndLolaExtra
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
---- !u!4 &5297941328090317099 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3701093892732837810, guid: 5ead8f74d586adf4b897cbe4adeace94, type: 3}
-  m_PrefabInstance: {fileID: 8852666023017062041}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &9080887342457234870
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -578,13 +503,25 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 7501969365887359510}
     m_Modifications:
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "I'm getting famished\u2026 My inner tube"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2736338909741817037, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "looks like a giant doughnut\u2026"
+      objectReference: {fileID: 0}
     - target: {fileID: 3320399566483130915, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: _eventTriggerID
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3701093892732837810, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: m_LocalPosition.x
@@ -630,6 +567,18 @@ PrefabInstance:
       propertyPath: _eventTriggerID
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[0]
+      value: "I'm thirsty\u2026 I could go for a SODA POP"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214090465150011467, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: messages.Array.data[1]
+      value: "at the SEASHORE HOUSE\u2026"
+      objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerName
       value: Ricky
@@ -637,6 +586,14 @@ PrefabInstance:
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerTitle
       value: Tuber
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
+      propertyPath: defeatDialogue.Array.data[0]
+      value: "Groan\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 8076466987143524744, guid: d40f95e1789df2d47884391f09ec1904, type: 3}
       propertyPath: trainerPartyTemplate.Array.data[0].level
