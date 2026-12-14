@@ -26,7 +26,7 @@ public class Party
 
     //add methods to retrieve info e.g. leader ability
 
-    public bool IsFull() => members.Count == members.Capacity;
+    public bool IsFull() => members.Count == PARTY_SIZE;
 
     public Pokemon GetFirstAvailable(){
         foreach(var p in members)

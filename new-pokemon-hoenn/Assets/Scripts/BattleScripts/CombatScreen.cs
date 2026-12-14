@@ -121,7 +121,9 @@ public class CombatScreen : MonoBehaviour
     public IEnumerator EndTrainerBattleSequence(Trainer enemyTrainer){
         yield return StartCoroutine(battleText.WriteMessageConfirm("Player defeated " + enemyTrainer.GetName()));
         yield return StartCoroutine(enemyTrainerImage.GetComponent<SingleAnimOverride>().PlayAnimationWait(1));
-        yield return StartCoroutine(battleText.WriteMessageConfirm(enemyTrainer.victoryMessage));
+        foreach(var msg in enemyTrainer.defeatDialogue)
+            yield return StartCoroutine(battleText.WriteMessageConfirm(msg));
+
         yield return StartCoroutine(battleText.WriteMessageConfirm("Player earned $" + enemyTrainer.rewardDollars + " for winning"));
     }
 

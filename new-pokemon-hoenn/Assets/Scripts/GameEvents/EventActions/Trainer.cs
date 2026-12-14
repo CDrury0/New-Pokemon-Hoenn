@@ -9,7 +9,7 @@ public class Trainer : EventAction
     public bool isDoubleBattle;
     [SerializeField] private string trainerTitle;
     [SerializeField] private string trainerName;
-    public string victoryMessage;
+    public List<string> defeatDialogue;
     public int rewardDollars;
     public EnemyAI trainerAI;
     public Sprite trainerSprite;
