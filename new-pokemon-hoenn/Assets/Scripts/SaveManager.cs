@@ -9,6 +9,7 @@ public class SaveManager : ScriptableObject
 {
     public static SaveManager Instance { get; private set; }
     public static SaveData LoadedSave { get; private set; }
+    public const string SAVE_VERSION = "0.1";
     public bool obfuscateSave;
     public bool skipSave;
 
@@ -22,10 +23,16 @@ public class SaveManager : ScriptableObject
         } catch(System.Exception){
             LoadedSave = null;
         }
+
+        if(LoadedSave.saveVersion != SAVE_VERSION) {
+            Debug.LogWarning("Save file version does not match current game save version");
+            LoadedSave = null;
+        }
     }
 
     public void SaveData(){
         SaveData saveData = new() {
+            saveVersion = SAVE_VERSION,
             currentPosition = new(ReferenceLib.ActiveArea.name, PlayerInput.Instance.playerTransform.position),
             lastHealedPosition = new(ReferenceLib.LastHealPosition.key?.name ?? "null", ReferenceLib.LastHealPosition.value),
             escapePosition = new(ReferenceLib.EscapePosition.key?.name ?? "null", ReferenceLib.EscapePosition.value),
