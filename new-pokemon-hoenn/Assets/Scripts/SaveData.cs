@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class SaveData
 {
+    public string saveVersion;
     public DynamicDictionary<string, Vector3>.Entry currentPosition;
     public DynamicDictionary<string, Vector3>.Entry lastHealedPosition;
     public DynamicDictionary<string, Vector3>.Entry escapePosition;
