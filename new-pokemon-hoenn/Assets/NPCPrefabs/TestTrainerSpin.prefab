@@ -124,7 +124,7 @@ Transform:
   m_GameObject: {fileID: 8671835066302808280}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 2, z: 1}
+  m_LocalScale: {x: 0.625, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 390733831891560162}
@@ -176,7 +176,7 @@ SpriteRenderer:
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 0
+  m_DrawMode: 1
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
@@ -203,7 +203,7 @@ BoxCollider2D:
     oldSize: {x: 0.625, y: 1}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
-    drawMode: 0
+    drawMode: 1
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
@@ -245,6 +245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 1342640348597609408}
   label: trigger music
   getClipsFromArea: 0
@@ -266,6 +267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 6206834959908735435}
   alertObject: {fileID: 3254360312741342902, guid: dce51a943d2a54f44a216be821939307, type: 3}
 --- !u!114 &6206834959908735435
@@ -281,6 +283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 7214090465150011467}
   moveToPlayer: 1
   xFirst: 0
@@ -300,7 +303,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 8076466987143524744}
+  stateSender: {fileID: 0}
   outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
   confirmationDelaySeconds: 0
   messages:
@@ -318,11 +323,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 408516362562542856}
   isDoubleBattle: 0
   trainerTitle: Trainer
   trainerName: Test
-  victoryMessage: It's over
+  defeatDialogue: []
   rewardDollars: 0
   trainerAI: {fileID: 3543319353181869969}
   trainerSprite: {fileID: 21300000, guid: e512a4c95a2e2e543b97d7881d6bd74d, type: 3}
@@ -344,8 +350,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -360,8 +366,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -376,8 +382,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -392,8 +398,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -408,8 +414,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   - pokemonDefault: {fileID: 0}
     ability: 0
     isShiny: 0
@@ -424,8 +430,8 @@ MonoBehaviour:
     weight: 0
     heldItem: {fileID: 0}
     moves: []
-    moveMaxPP: 00000000000000000000000000000000
     nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
   battleInventory: []
   inventoryTemplate: []
 --- !u!114 &3543319353181869969
@@ -454,6 +460,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   label: battle music
   getClipsFromArea: 0
@@ -475,6 +482,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   label: victory music
   getClipsFromArea: 0
@@ -496,6 +504,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   toMarkComplete:
   - {fileID: 6796235339155225970}
@@ -531,7 +540,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
+  stateSender: {fileID: 0}
   outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
   confirmationDelaySeconds: 0
   messages:
@@ -549,8 +560,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
+  waitSecondsAfter: 0
   nextEvent: {fileID: 0}
   timeToWait: 1
+  stateToPass: {fileID: 0}
   transitionObjPrefab: {fileID: 5943331842627113238, guid: 39bdca81c1f9cd845b7ae9a2e6dc12d5, type: 3}
   destroyOwnTransitionAfterWait: 0
   previousTransitionToDestroy: {fileID: 0}
