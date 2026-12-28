@@ -124,7 +124,7 @@ Transform:
   m_GameObject: {fileID: 8671835066302808280}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.625, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 390733831891560162}
@@ -172,7 +172,7 @@ SpriteRenderer:
   m_SortingLayerID: -637121509
   m_SortingLayer: 4
   m_SortingOrder: 0
-  m_Sprite: {fileID: -781746410, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
+  m_Sprite: {fileID: 1925740283, guid: 6a67b0ad6cdf773ebb0e3cea7210b508, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -200,7 +200,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.625, y: 1}
+    oldSize: {x: 1, y: 1.375}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 1
@@ -346,12 +346,11 @@ MonoBehaviour:
   waitSecondsAfter: 0
   nextEvent: {fileID: 408516362562542856}
   isDoubleBattle: 0
-  trainerTitle: Trainer
+  trainerClass: {fileID: 0}
   trainerName: Test
   defeatDialogue: []
   rewardDollars: 0
   trainerAI: {fileID: 3543319353181869969}
-  trainerSprite: {fileID: 21300000, guid: e512a4c95a2e2e543b97d7881d6bd74d, type: 3}
   battleMusic: {fileID: 4819224395196761987}
   victoryMusic: {fileID: 647040502150291600}
   introAnimation: {fileID: 1422851680844052151}
@@ -600,21 +599,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8843794b4ca8bc64282afe435f365b4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spritesObj: {fileID: 11400000, guid: 0dc7803d77a1bab90af608b4c2d24b4e, type: 2}
   state: 0
   spriteRenderer: {fileID: 364817839153986707}
-  sprites:
-  - {fileID: -781746410, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: 1102913969, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -1797258283, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -1819363177, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: 1252005695, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -475466124, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -789779903, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -89131834, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -1662274975, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: 1494018120, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: 668205097, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
-  - {fileID: -223497272, guid: 1c126c9c4b4f7a64db3d48039b97cbec, type: 3}
 --- !u!114 &-8647103234520248257
 MonoBehaviour:
   m_ObjectHideFlags: 0

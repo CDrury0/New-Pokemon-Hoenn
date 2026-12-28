@@ -59,9 +59,9 @@ public class CombatScreen : MonoBehaviour
         GameObject oldTrainerImage = enemyTrainerImage.gameObject;
         enemyTrainerImage = Instantiate(enemyTrainerImagePrefab, oldTrainerImage.transform.parent).GetComponent<Image>();
         Destroy(oldTrainerImage);
-        enemyTrainerImage.gameObject.SetActive(CombatSystem.EnemyTrainer?.trainerSprite != null);
-        if(CombatSystem.EnemyTrainer?.trainerSprite != null){
-            enemyTrainerImage.sprite = CombatSystem.EnemyTrainer.trainerSprite;
+        enemyTrainerImage.gameObject.SetActive(CombatSystem.EnemyTrainer?.trainerClass.portrait != null);
+        if(CombatSystem.EnemyTrainer?.trainerClass.portrait != null){
+            enemyTrainerImage.sprite = CombatSystem.EnemyTrainer.trainerClass.portrait;
         }
         else{
             wildMon.battleHUD.SetBattleHUD(wildMon.pokemon);
