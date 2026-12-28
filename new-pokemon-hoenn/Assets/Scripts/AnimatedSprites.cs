@@ -4,10 +4,11 @@ using UnityEngine;
 
 public class AnimatedSprites : MonoBehaviour
 {
+    public NPCSprites spritesObj;
+    [Tooltip("Controlled via animator controller at runtime")]
     public int state;
     [SerializeField] private SpriteRenderer spriteRenderer;
-    [Tooltip("Start with 'up' state and rotate clockwise")]
-    [SerializeField] private Sprite[] sprites;
+    List<Sprite> sprites;
 
     void Update() {
         try{
@@ -16,5 +17,9 @@ public class AnimatedSprites : MonoBehaviour
         catch(System.IndexOutOfRangeException){
             Debug.LogWarning(gameObject.name + ": A sprite corresponding to the state set does not exist");
         }
+    }
+
+    void Awake() {
+        sprites = spritesObj.GetSprites();
     }
 }

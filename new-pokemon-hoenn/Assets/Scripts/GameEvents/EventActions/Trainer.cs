@@ -7,12 +7,11 @@ using UnityEngine;
 public class Trainer : EventAction
 {
     public bool isDoubleBattle;
-    [SerializeField] private string trainerTitle;
+    public TrainerClass trainerClass;
     [SerializeField] private string trainerName;
     public List<string> defeatDialogue;
     public int rewardDollars;
     public EnemyAI trainerAI;
-    public Sprite trainerSprite;
     public AudioPlayer battleMusic;
     public AudioPlayer victoryMusic;
     public EventAnimation introAnimation;
@@ -21,7 +20,7 @@ public class Trainer : EventAction
     [SerializeField] private List<ItemData> inventoryTemplate;
 
     public string GetName(){
-        return trainerTitle + " " + trainerName;
+        return trainerClass.displayName + " " + trainerName;
     }
 
     void Awake() {
