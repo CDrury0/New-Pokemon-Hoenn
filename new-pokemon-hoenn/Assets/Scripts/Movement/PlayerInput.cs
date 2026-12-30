@@ -60,8 +60,8 @@ public class PlayerInput : MonoBehaviour
     }
 
     public void SetPlayerPosition(Vector3 newPosition) {
-        followPoint.position = newPosition - PlayerHeightOffset;
-        playerTransform.position = newPosition - PlayerHeightOffset;
+        followPoint.position = newPosition;
+        playerTransform.position = newPosition;
     }
 
     public Collider2D GetColliderAtNextStep() {

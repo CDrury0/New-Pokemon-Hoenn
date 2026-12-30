@@ -91,4 +91,30 @@ public class WriteText : MonoBehaviour
         Destroy(floatObj);
         skip = false;
     }
+
+    public IEnumerator WriteMessageWaitUntil(string message, System.Func<bool> pred) {
+        if (string.IsNullOrEmpty(message)) {
+            yield break;
+        }
+
+        text.text = "";
+        gameObject.SetActive(true);
+        skip = false;
+        foreach (char c in message) {
+            text.text += c;
+            yield return new WaitForSeconds(0.02f);
+
+            if(skip) {
+                text.text = message;
+                skip = false;
+                break;
+            }
+        }        
+        GameObject floatObj = Instantiate(floatIndicator, transform.position, Quaternion.identity, transform);
+        floatObj.GetComponent<RectTransform>().anchoredPosition = new Vector2(text.preferredWidth + 55, 0);
+
+        yield return new WaitUntil(pred);
+        Destroy(floatObj);
+        skip = false;
+    }
 }

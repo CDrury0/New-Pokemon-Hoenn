@@ -9,6 +9,6 @@ public class EventState : ScriptableObject
     public int value = DEFAULT_VALUE;
 
     public bool IsUnset() => value == DEFAULT_VALUE;
-
     public void ResetVal() => value = DEFAULT_VALUE;
+    public void UpdateVal(int newVal) => value = newVal;
 }

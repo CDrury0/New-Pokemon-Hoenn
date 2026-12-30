@@ -51,9 +51,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   destroySelfOnComplete: 0
   waitSecondsAfter: 0
-  nextEvent: {fileID: -1473709560918842204}
-  condition: {fileID: 11400000, guid: bd1a6cfcc7ba62301ba5f29b34fbd4ac, type: 2}
-  falseEvent: {fileID: -6473350711676794479}
+  nextEvent: {fileID: -6473350711676794479}
+  stateCondition: {fileID: 11400000, guid: bd1a6cfcc7ba62301ba5f29b34fbd4ac, type: 2}
+  conditions:
+  - key: {fileID: 11400000, guid: bd1a6cfcc7ba62301ba5f29b34fbd4ac, type: 2}
+    value: {fileID: -1473709560918842204}
 --- !u!114 &-1473709560918842204
 MonoBehaviour:
   m_ObjectHideFlags: 0

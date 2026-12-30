@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+[CreateAssetMenu(menuName = "Event/EventStateCondition")]
 public class EventStateCondition : EventCondition
 {
     private enum Operation {Greater, Less, Equal}
