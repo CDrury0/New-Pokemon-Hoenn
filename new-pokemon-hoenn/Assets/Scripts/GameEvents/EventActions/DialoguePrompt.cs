@@ -25,6 +25,9 @@ public class DialoguePrompt : Dialogue {
             if(s == messages[^1]){
                 var selectionWrap = GameObject.FindGameObjectWithTag("SelectionWrap");
                 foreach(var option in responseOptions){
+                    if(option.showIfTrue is not null && !option.showIfTrue.IsConditionTrue())
+                        continue;
+                        
                     var optionButton = Instantiate(selectionButtonPrefab, selectionWrap.transform);
                     var text = optionButton.GetComponentInChildren<TextMeshProUGUI>().text = option.label;
                     optionButton.GetComponent<Button>().onClick.AddListener(() => {
