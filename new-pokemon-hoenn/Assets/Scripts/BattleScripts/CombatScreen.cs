@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System.Linq;
 
 public class CombatScreen : MonoBehaviour
 {
@@ -33,6 +34,8 @@ public class CombatScreen : MonoBehaviour
     public EventAnimation barsOpening;
     [SerializeField] private SingleAnimOverride playerPlatform;
     [SerializeField] private SingleAnimOverride enemyPlatform;
+    public PartyStatusBar enemyPartyStatusBar;
+    public PartyStatusBar playerPartyStatusBar;
 
     public void SetBattleSpriteFormat(bool isDoubleBattle){
         player1hud.SlideOut();
@@ -88,33 +91,56 @@ public class CombatScreen : MonoBehaviour
     private IEnumerator WriteOpeningBattleMessage(string wildMonName){
         Trainer enemy = CombatSystem.EnemyTrainer;
         string message = enemy == null
-        ? "A wild " + wildMonName + " appeared!"
-        : enemy.GetName() + " would like to battle";
+            ? "A wild " + wildMonName + " appeared!"
+            : enemy.GetName() + " would like to battle";
         yield return StartCoroutine(battleText.WriteMessageConfirm(message));
     }
 
     public IEnumerator OpeningAnimationSequence(List<BattleTarget> battleTargets, BattleTarget wildMon){
         yield return StartCoroutine(barsOpening.TransitionLogic());
         yield return StartCoroutine(EncounterAnimation(wildMon));
+
+        if(CombatSystem.EnemyTrainer != null){
+            enemyPartyStatusBar.SetImageEls(CombatLib.CombatSystem.EnemyParty);
+            playerPartyStatusBar.SetImageEls(PlayerParty.Instance.playerParty);
+            
+            StartCoroutine(enemyPartyStatusBar.SlideInIntro());
+            yield return new WaitForSeconds(0.05f);
+            StartCoroutine(playerPartyStatusBar.SlideInIntro());
+            yield return new WaitForSeconds(0.5f);
+        }
+
         yield return StartCoroutine(WriteOpeningBattleMessage(wildMon.pokemon.pokemonName));
 
         if(CombatSystem.EnemyTrainer != null){
+            enemyPartyStatusBar.SlideOut();
+            playerPartyStatusBar.SlideOut();
+
             enemyTrainerImage.GetComponent<SingleAnimOverride>().PlayAnimation();
             List<BattleTarget> enemyMons = battleTargets.FindAll(b => !b.teamBattleModifier.isPlayerTeam);
-            TempSendOutAnimation(enemyMons);
+            StartCoroutine(TempSendOutAnimation(enemyMons));
+
+            var enemyMonsName = string.Join(" and ", enemyMons.Select((mon) => mon.pokemon.nickName));
+            yield return StartCoroutine(battleText.WriteMessage(CombatSystem.EnemyTrainer.GetName() + " sent out " + enemyMonsName));
         }
 
         List<BattleTarget> playerMons = battleTargets.FindAll(b => b.teamBattleModifier.isPlayerTeam);
-        TempSendOutAnimation(playerMons);
+        StartCoroutine(TempSendOutAnimation(playerMons));
+
+        var playerMonsName = string.Join(" and ", playerMons.Select((mon) => mon.pokemon.nickName));
+        yield return StartCoroutine(battleText.WriteMessage("Go " + playerMonsName + "!"));
     }
 
-    private void TempSendOutAnimation(List<BattleTarget> teamMons){
+    private IEnumerator TempSendOutAnimation(List<BattleTarget> teamMons){
         foreach(BattleTarget mon in teamMons){
             //play send out animation, and wait slightly
             mon.battleHUD.SetBattleHUD(mon.pokemon);
             mon.monSpriteObject.GetComponent<Image>().sprite = mon.teamBattleModifier.isPlayerTeam ? mon.pokemon.backSprite : mon.pokemon.frontSprite;
             mon.battleHUD.SlideIn();
             mon.monSpriteObject.SetActive(true);
+
+            AudioManager.Instance.PlaySoundEffect(mon.pokemon.pokemonDefault.cry, 0.2f);
+            yield return new WaitForSeconds(0.1f);
         }
     }
 
@@ -124,7 +150,7 @@ public class CombatScreen : MonoBehaviour
         foreach(var msg in enemyTrainer.defeatDialogue)
             yield return StartCoroutine(battleText.WriteMessageConfirm(msg));
 
-        yield return StartCoroutine(battleText.WriteMessageConfirm("Player earned $" + enemyTrainer.rewardDollars + " for winning"));
+        //yield return StartCoroutine(battleText.WriteMessageConfirm("Player earned $" + enemyTrainer.rewardDollars + " for winning"));
     }
 
     public void ShowMoveButtons(Pokemon p, bool[] isSelectables){
