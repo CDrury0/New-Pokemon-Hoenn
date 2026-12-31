@@ -651,6 +651,17 @@ public class CombatSystem : MonoBehaviour
         replacing.battleHUD.SetBattleHUD(replacing.pokemon);
         replacing.monSpriteObject.GetComponent<Image>().sprite = replacing.teamBattleModifier.isPlayerTeam ? replacing.pokemon.backSprite : replacing.pokemon.frontSprite;
         
+        //show party status indicators
+        combatScreen.playerPartyStatusBar.SetImageEls(PlayerParty.Party);
+        combatScreen.playerPartyStatusBar.SlideIn();
+
+        combatScreen.enemyPartyStatusBar.SetImageEls(EnemyParty);
+        combatScreen.enemyPartyStatusBar.SlideIn();
+        yield return new WaitForSeconds(3f);
+
+        combatScreen.playerPartyStatusBar.SlideOut();
+        combatScreen.enemyPartyStatusBar.SlideOut();
+
         //replace setActives with animations
         replacing.monSpriteObject.SetActive(true);
         replacing.battleHUD.SlideIn();
@@ -662,7 +673,11 @@ public class CombatSystem : MonoBehaviour
             ReferenceLib.UpdateDexStatus(replacing.pokemon.pokemonDefault, DexStatus.Seen);
         }
 
-        string message = replacing.teamBattleModifier.isPlayerTeam ? "Go " + replacing.pokemon.nickName + "!" : "Enemy sent out " + replacing.pokemon.nickName;
+        AudioManager.Instance.PlaySoundEffect(replacing.pokemon.pokemonDefault.cry, 0.2f);
+        string message = replacing.teamBattleModifier.isPlayerTeam
+            ? "Go " + replacing.pokemon.nickName + "!"
+            : EnemyTrainer.GetName() + " sent out " + replacing.pokemon.nickName;
+
         yield return StartCoroutine(combatScreen.battleText.WriteMessage(message));
     }
 
@@ -693,6 +708,9 @@ public class CombatSystem : MonoBehaviour
     }
 
     private IEnumerator EndBattle(){
+        combatScreen.playerPartyStatusBar.ResetImageEls();
+        combatScreen.enemyPartyStatusBar.ResetImageEls();
+
         bool willEvolutionOccur = false;
         //victory is overridden in the case of explicit loss; treat e.g. whirlwind exits as wins
         PlayerVictory = true;
