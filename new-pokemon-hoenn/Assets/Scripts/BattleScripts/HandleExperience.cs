@@ -86,6 +86,7 @@ public class HandleExperience : MonoBehaviour
         yield return StartCoroutine(levelUp.DoLevelUpScreen(oldStats, p.stats, p.nickName));
         Destroy(levelUp.gameObject);
         GameObject learnedMove = LearnMoveScreen.GetValidMoveToLearn(p);
+        Debug.Log(learnedMove);
         if (learnedMove != null){
             LearnMoveScreen learnScreen = Instantiate(learnMoveScreenPrefab).GetComponent<LearnMoveScreen>();
             yield return StartCoroutine(learnScreen.DoLearnMoveScreen(p, learnedMove, (string message) => messageOutput(message)));

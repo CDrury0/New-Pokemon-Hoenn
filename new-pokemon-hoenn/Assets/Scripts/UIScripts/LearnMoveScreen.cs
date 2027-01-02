@@ -38,14 +38,17 @@ public class LearnMoveScreen : MonoBehaviour
     }
 
     private void LearnMove(Pokemon p, GameObject move) {
-        p.moves[MoveReplaced] = new(move);
+        if(MoveReplaced == -1)
+            p.moves.Add(new(move));
+        else
+            p.moves[MoveReplaced] = new(move);
     }
 
     public IEnumerator DoLearnMoveScreen(Pokemon p, GameObject move, System.Func<string, IEnumerator> messageOutput) {
         MoveData moveData = move.GetComponent<MoveData>();
         
-        if(p.moves.Contains(null)){
-            MoveReplaced = p.moves.IndexOf(null);
+        if(p.moves.Count < Pokemon.MAX_MOVES){
+            MoveReplaced = -1;
             LearnMove(p, move);
         }
         else{
@@ -81,6 +84,6 @@ public class LearnMoveScreen : MonoBehaviour
     /// </summary>
     public static GameObject GetValidMoveToLearn(Pokemon p){
         GameObject tentativeMove = p.pokemonDefault.learnedMoves[p.level];
-        return tentativeMove != null && p.moves.Find(slot => slot.Move == tentativeMove) != null ? tentativeMove : null;
+        return tentativeMove != null && p.moves.Find(slot => slot.Move == tentativeMove) == null ? tentativeMove : null;
     }
 }
