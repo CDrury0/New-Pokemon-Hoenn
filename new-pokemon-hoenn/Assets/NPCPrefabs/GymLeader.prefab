@@ -1,0 +1,610 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8671835066302808280
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3701093892732837810}
+  - component: {fileID: 364817839153986707}
+  - component: {fileID: 1372461811057861201}
+  - component: {fileID: 6796235339155225970}
+  - component: {fileID: 4276234133736594999}
+  - component: {fileID: 7251264271731407936}
+  - component: {fileID: 7240985657677957933}
+  - component: {fileID: 7214090465150011467}
+  - component: {fileID: 1422851680844052151}
+  - component: {fileID: 8076466987143524744}
+  - component: {fileID: 3543319353181869969}
+  - component: {fileID: 4819224395196761987}
+  - component: {fileID: 647040502150291600}
+  - component: {fileID: -5537611402493538147}
+  - component: {fileID: -4083796975904232981}
+  - component: {fileID: 2125522801518383015}
+  - component: {fileID: 408516362562542856}
+  - component: {fileID: 2736338909741817037}
+  - component: {fileID: -6946566576354051915}
+  - component: {fileID: 7467182502675333466}
+  - component: {fileID: 6312910199327790137}
+  - component: {fileID: -8647103234520248257}
+  m_Layer: 6
+  m_Name: GymLeader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3701093892732837810
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 2, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &364817839153986707
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -637121509
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1925740283, guid: 6a67b0ad6cdf773ebb0e3cea7210b508, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 1
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!61 &1372461811057861201
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: -0.25}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1.375}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 1
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.9, y: 0.4}
+  m_EdgeRadius: 0
+--- !u!114 &6796235339155225970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89de7da6b36b11d4cb1c519b9192487f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  allowInput: 0
+  triggerMethod: 0
+  destroyIfAlreadyDone: 0
+  destroyIfTrue: {fileID: 0}
+  _eventTriggerID: 2
+  eventActions:
+  - {fileID: 4276234133736594999}
+  eventsIfAlreadyDone:
+  - {fileID: 2736338909741817037}
+  movementToStop: {fileID: 0}
+  movementToFacePlayer: {fileID: -6946566576354051915}
+--- !u!114 &4276234133736594999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3400836714419a7a2ba35271ca3bba48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 7251264271731407936}
+  stateSender: {fileID: 0}
+  outputObject: {fileID: 404722720739603072, guid: 8e7cedbb5ca479365a99c13cf8197df6, type: 3}
+  confirmationDelaySeconds: 0
+  messages:
+  - Are you ready to fight me?
+  responseOptions:
+  - showIfTrue: {fileID: 0}
+    label: Yes
+    state: {fileID: 11400000, guid: 288e5dd7b6298ca9293ade4a0a56a253, type: 2}
+    newStateVal: 0
+  - showIfTrue: {fileID: 0}
+    label: No
+    state: {fileID: 11400000, guid: 288e5dd7b6298ca9293ade4a0a56a253, type: 2}
+    newStateVal: 1
+  selectionButtonPrefab: {fileID: 6321212553383694024, guid: 0f6d9f2c4a0f4b546840b39cd81c3c11, type: 3}
+--- !u!114 &7251264271731407936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 661558ac9ebb9c44f9cacda17c9fb6a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  stateCondition: {fileID: 0}
+  conditions:
+  - key: {fileID: 11400000, guid: cf51659cdea7f7df6a2ea3e2fccf1e7a, type: 2}
+    value: {fileID: 7214090465150011467}
+  - key: {fileID: 11400000, guid: 5f991f0fffa07d1669659a3dbee5e642, type: 2}
+    value: {fileID: 7240985657677957933}
+--- !u!114 &7240985657677957933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f313c0a2db61504fb2c0cef1dfefc73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  stateSender: {fileID: 0}
+  outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
+  confirmationDelaySeconds: 0
+  messages:
+  - Let me know when you are ready to fight
+--- !u!114 &7214090465150011467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f313c0a2db61504fb2c0cef1dfefc73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 8076466987143524744}
+  stateSender: {fileID: 0}
+  outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
+  confirmationDelaySeconds: 0
+  messages:
+  - Let's rumble!
+--- !u!114 &1422851680844052151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f5f50b686ac8d74489a244cfd5f1b80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  timeToWait: 1
+  stateToPass: {fileID: 0}
+  transitionObjPrefab: {fileID: 5943331842627113238, guid: 39bdca81c1f9cd845b7ae9a2e6dc12d5, type: 3}
+  destroyOwnTransitionAfterWait: 0
+  previousTransitionToDestroy: {fileID: 0}
+--- !u!114 &8076466987143524744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9352ab1706b50e747bb79c8550ea6fae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: -5537611402493538147}
+  isDoubleBattle: 0
+  trainerClass: {fileID: 0}
+  trainerName: Test
+  defeatDialogue:
+  - Well done!
+  - You have earned your badge!
+  rewardDollars: 0
+  trainerAI: {fileID: 3543319353181869969}
+  battleMusic: {fileID: 4819224395196761987}
+  victoryMusic: {fileID: 647040502150291600}
+  introAnimation: {fileID: 1422851680844052151}
+  trainerPartyTemplate:
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  - pokemonDefault: {fileID: 0}
+    ability: 0
+    isShiny: 0
+    ballUsed: {fileID: 0}
+    evTotal: 0
+    effortValues: 000000000000000000000000000000000000000000000000
+    individualValues: 000000000000000000000000000000000000000000000000
+    level: 0
+    friendship: 0
+    gender: 0
+    height: 0
+    weight: 0
+    heldItem: {fileID: 0}
+    moves: []
+    nature: {fileID: 0}
+    hiddenPowerType: {fileID: 0}
+  battleInventory: []
+  inventoryTemplate: []
+--- !u!114 &3543319353181869969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e4664f8333e0904cad33eed3db600a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  trainer: {fileID: 8076466987143524744}
+--- !u!114 &4819224395196761987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b407f14476fd5343b67581841e27937, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  label: battle music
+  getClipsFromArea: 0
+  fadeOutMusic: 0
+  musicVolumeReduction: 0
+  soundToPlay: {fileID: 0}
+  musicIntro: {fileID: 8300000, guid: 1dc06fae19a775b058268b7114c8b709, type: 3}
+  musicLoop: {fileID: 8300000, guid: b1a81bace22e28a71b908feabe18da2e, type: 3}
+--- !u!114 &647040502150291600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b407f14476fd5343b67581841e27937, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  label: victory music
+  getClipsFromArea: 0
+  fadeOutMusic: 0
+  musicVolumeReduction: 0
+  soundToPlay: {fileID: 0}
+  musicIntro: {fileID: 8300000, guid: ffebb140d38372a2c9d77b9f740f5c35, type: 3}
+  musicLoop: {fileID: 8300000, guid: 68050fa853775099496a81bd8723327a, type: 3}
+--- !u!114 &-5537611402493538147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf8d5f30d7a049c39bc3b6580b6f2a30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: -4083796975904232981}
+  toGive: {fileID: 0}
+--- !u!114 &-4083796975904232981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b407f14476fd5343b67581841e27937, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 2125522801518383015}
+  label: 
+  getClipsFromArea: 0
+  fadeOutMusic: 0
+  musicVolumeReduction: 1
+  soundToPlay: {fileID: 8300000, guid: 1100be4e3522e7cc482107d45fde5a1e, type: 3}
+  musicIntro: {fileID: 0}
+  musicLoop: {fileID: 0}
+--- !u!114 &2125522801518383015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f313c0a2db61504fb2c0cef1dfefc73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 408516362562542856}
+  stateSender: {fileID: 0}
+  outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
+  confirmationDelaySeconds: 0
+  messages:
+  - Player received the Stone Badge!
+--- !u!114 &408516362562542856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c98315a3eed91c4884e071301fec9cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  toMarkComplete:
+  - {fileID: 6796235339155225970}
+--- !u!114 &2736338909741817037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f313c0a2db61504fb2c0cef1dfefc73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroySelfOnComplete: 0
+  waitSecondsAfter: 0
+  nextEvent: {fileID: 0}
+  stateSender: {fileID: 0}
+  outputObject: {fileID: 6395187810024367364, guid: 9c92721c2f421aa43b0c072532c15f70, type: 3}
+  confirmationDelaySeconds: 0
+  messages:
+  - Your next destination is Dewford, but you'll need to sail to reach it...
+--- !u!114 &-6946566576354051915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e60a8570e992fc469f20b8de3b3e8e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Halt: 0
+  moveSpeed: 0
+  detectionRange: 3
+  detectionCollider: {fileID: 0}
+  animator: {fileID: 7467182502675333466}
+  faceDirection: {x: 0, y: -1}
+--- !u!95 &7467182502675333466
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: aa8d3b242066fa748afdae2abee56a8f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6312910199327790137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8843794b4ca8bc64282afe435f365b4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spritesObj: {fileID: 11400000, guid: de9a8428fa00c20859bed146c40d28f8, type: 2}
+  state: 0
+  spriteRenderer: {fileID: 364817839153986707}
+--- !u!114 &-8647103234520248257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671835066302808280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86bf6560189a1f443805a441489bb9bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
