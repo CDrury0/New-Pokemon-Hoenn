@@ -753,6 +753,7 @@ public class CombatSystem : MonoBehaviour
 
         //does this playSound ultimately belong here??
         areaMusic.PlaySound();
+        yield return new WaitForSeconds(1f);
 
         CleanUpAfterBattle();
         
