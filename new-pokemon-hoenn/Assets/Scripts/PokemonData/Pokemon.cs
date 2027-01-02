@@ -147,6 +147,7 @@ public class Pokemon : IStateDialogue, IStateFeature
         this.individualValues = p.individualValues;
         this.level = p.level;
         this.nature = p.nature ?? ReferenceLib.GetNatures().Find(n => n.name == "Hardy");
+        experience = pokemonDefault.CalculateExperienceAtLevel(level);
         UpdateStats();
         this.CurrentHealth = stats[0];
         this.Friendship = p.friendship != 0 ? p.friendship : this.pokemonDefault.friendship;
