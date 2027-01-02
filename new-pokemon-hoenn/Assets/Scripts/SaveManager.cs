@@ -24,7 +24,7 @@ public class SaveManager : ScriptableObject
             LoadedSave = null;
         }
 
-        if(LoadedSave.saveVersion != SAVE_VERSION) {
+        if(LoadedSave?.saveVersion != SAVE_VERSION) {
             Debug.LogWarning("Save file version does not match current game save version");
             LoadedSave = null;
         }

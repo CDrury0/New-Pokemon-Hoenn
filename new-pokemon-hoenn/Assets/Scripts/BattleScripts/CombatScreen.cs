@@ -164,7 +164,7 @@ public class CombatScreen : MonoBehaviour
     private void PopulateMoveButton(Pokemon pokemon, int whichMove, bool isSelectable){
         Image buttonImage = moveButtons[whichMove].GetComponent<Image>();
         TextMeshProUGUI buttonText = moveButtons[whichMove].GetComponentInChildren<TextMeshProUGUI>();
-        if(pokemon.moves[whichMove] == null){
+        if(pokemon.moves.ElementAtOrDefault(whichMove) == null){
             buttonText.text = "---";
             buttonImage.color = emptyColor;
         }
