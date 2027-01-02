@@ -651,16 +651,18 @@ public class CombatSystem : MonoBehaviour
         replacing.battleHUD.SetBattleHUD(replacing.pokemon);
         replacing.monSpriteObject.GetComponent<Image>().sprite = replacing.teamBattleModifier.isPlayerTeam ? replacing.pokemon.backSprite : replacing.pokemon.frontSprite;
         
-        //show party status indicators
-        combatScreen.playerPartyStatusBar.SetImageEls(PlayerParty.Party);
-        combatScreen.playerPartyStatusBar.SlideIn();
-
-        combatScreen.enemyPartyStatusBar.SetImageEls(EnemyParty);
-        combatScreen.enemyPartyStatusBar.SlideIn();
-        yield return new WaitForSeconds(3f);
-
-        combatScreen.playerPartyStatusBar.SlideOut();
-        combatScreen.enemyPartyStatusBar.SlideOut();
+        //show party status indicators, if trainer battle
+        if(EnemyTrainer is not null){
+            combatScreen.playerPartyStatusBar.SetImageEls(PlayerParty.Party);
+            combatScreen.playerPartyStatusBar.SlideIn();
+    
+            combatScreen.enemyPartyStatusBar.SetImageEls(EnemyParty);
+            combatScreen.enemyPartyStatusBar.SlideIn();
+            yield return new WaitForSeconds(3f);
+    
+            combatScreen.playerPartyStatusBar.SlideOut();
+            combatScreen.enemyPartyStatusBar.SlideOut();
+        }
 
         //replace setActives with animations
         replacing.monSpriteObject.SetActive(true);
